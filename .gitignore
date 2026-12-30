@@ -1,0 +1,28 @@
+# Local working copies. The clean versions are in the "Offline ..." folders,
+# and the project has its own repository:
+# https://github.com/Himadri-Biswas/CSE-406-Project
+/offline1/
+/OFF2Try1/
+/PROJECT/
+/0.CSE406_Assignment_v2.pdf
+
+# Course server binaries (handed out on Moodle; the Linux one is over 100 MB)
+server_linux
+server_mac
+server_windows.exe
+
+# Files Bob saves while running offline 1
+received_files/
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Editor and OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
